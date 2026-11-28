@@ -1,1 +1,8 @@
-（~/screen.png参照)
+# rclone-oauth
+
+Personal OAuth client for rclone.
+
+## Privacy Policy
+
+This OAuth client is used only by the repository owner (personal use) to access their own Google Drive via rclone.
+No data is collected, stored, or shared with any third party.
